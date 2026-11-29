@@ -30,9 +30,8 @@ function MobileNav() {
           <Link
             key={item.path}
             to={item.path}
-            className={`flex flex-1 flex-col items-center justify-center py-1 transition-colors ${
-              isActive ? "text-indigo-600 font-bold" : "text-slate-500 hover:text-slate-800"
-            }`}
+            className={`flex flex-1 flex-col items-center justify-center py-1 transition-colors ${isActive ? "text-indigo-600 font-bold" : "text-slate-500 hover:text-slate-800"
+              }`}
           >
             <Icon size={20} className={isActive ? "text-indigo-600 stroke-[2.5]" : "text-slate-500"} />
             <span className="mt-1 text-[11px] font-medium leading-none">{item.label}</span>

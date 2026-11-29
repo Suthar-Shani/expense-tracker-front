@@ -8,6 +8,7 @@ import Transaction from "./pages/transactions";
 import Categories from "./pages/categories";
 import Analysis from "./pages/analysis";
 import Accounts from "./pages/account";
+import AiAssistant from "./components/AiAssistant";
 
 /**
  * ProtectedRoute Component
@@ -125,6 +126,7 @@ function App() {
         {/* Catch-all fallback */}
         <Route path="*" element={<Navigate to="/dashboard" replace />} />
       </Routes>
+      <AiAssistant />
     </BrowserRouter>
   );
 }
