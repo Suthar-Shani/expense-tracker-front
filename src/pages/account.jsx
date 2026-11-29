@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import Sidebar from "../components/Sidebar";
 import MobileNav from "../components/MobileNav";
+import MobileLogoutButton from "../components/MobileLogoutButton";
 import { API_BASE_URL } from "../config/api";
 import {
   Bell,
@@ -340,6 +341,8 @@ function Accounts() {
             <div className="flex h-9 w-9 items-center justify-center rounded-full bg-slate-900 text-xs font-bold text-white shadow-sm sm:h-10 sm:w-10 sm:text-sm">
               SS
             </div>
+
+            <MobileLogoutButton />
           </div>
         </header>
 
