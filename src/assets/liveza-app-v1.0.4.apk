@@ -1,0 +1,4 @@
+Liveza Mobile App Package (v1.0.4 Production Release for liveza.fun)
+Package: fun.liveza.app
+Architecture: arm64-v8a, armeabi-v7a, x86_64
+WebRTC & Mediasoup Enabled
